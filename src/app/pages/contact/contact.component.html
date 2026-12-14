@@ -1,0 +1,58 @@
+
+<section class="min-h-screen bg-white px-6 py-20 dark:bg-gray-950">
+  <div class="mx-auto max-w-5xl">
+
+    <div class="mb-16 text-center">
+      <p class="mb-3 font-semibold uppercase tracking-widest text-blue-600 dark:text-blue-400">
+        Let's Connect
+      </p>
+
+      <h1 class="text-4xl font-extrabold text-gray-900 dark:text-white sm:text-5xl">
+        Contact Me
+      </h1>
+
+      <div class="mx-auto mt-5 h-1 w-20 rounded-full bg-blue-600"></div>
+
+      <p class="mx-auto mt-6 max-w-2xl leading-8 text-gray-600 dark:text-gray-400">
+        I'm always interested in discussing software development,
+        new opportunities, and interesting projects.
+        Feel free to get in touch.
+      </p>
+    </div>
+
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      @for (item of contactDetails; track item.title) {
+        <a
+          [href]="item.link"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-2xl border border-gray-200 bg-gray-50 p-7 text-center transition duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg dark:border-gray-700 dark:bg-gray-900">
+
+          <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-blue-100 text-3xl dark:bg-blue-900/40">
+            {{ item.icon }}
+          </div>
+
+          <h2 class="mb-2 text-lg font-bold text-gray-900 dark:text-white">
+            {{ item.title }}
+          </h2>
+
+          <p class="break-all text-sm text-blue-600 dark:text-blue-400">
+            {{ item.value }}
+          </p>
+
+        </a>
+      }
+
+    </div>
+
+    <!-- <div class="mt-12 text-center">
+      <a
+        href="mailto:arupb0527@gmail.com"
+        class="inline-block rounded-lg bg-blue-600 px-8 py-3 font-semibold text-white shadow-md transition hover:bg-blue-700">
+        Send Me an Email
+      </a>
+    </div> -->
+
+  </div>
+</section>

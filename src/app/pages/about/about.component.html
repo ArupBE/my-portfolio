@@ -1,0 +1,108 @@
+
+<section class="min-h-screen bg-white px-6 py-20 dark:bg-gray-950">
+
+  <div class="mx-auto max-w-6xl">
+
+    <!-- Page Heading -->
+    <div class="mb-16 text-center">
+      <p class="mb-3 font-semibold uppercase tracking-widest text-blue-600 dark:text-blue-400">
+        Get to know me
+      </p>
+
+      <h1 class="text-4xl font-extrabold text-gray-900 dark:text-white sm:text-5xl">
+        About Me
+      </h1>
+
+      <div class="mx-auto mt-5 h-1 w-20 rounded-full bg-blue-600"></div>
+    </div>
+
+    <!-- Introduction -->
+    <div class="mb-16 grid items-center gap-10 md:grid-cols-3">
+
+      <div class="md:col-span-2">
+        <h2 class="mb-5 text-2xl font-bold text-gray-900 dark:text-white">
+          Software Developer & Web Application Developer
+        </h2>
+
+        <p class="whitespace-pre-line text-base leading-8 text-gray-600 dark:text-gray-400">
+          {{ professionalSummary }}
+        </p>
+
+        <p class="mt-5 leading-8 text-gray-600 dark:text-gray-400">
+          I graduated with a Bachelor of Technology in Computer Science
+          and Engineering from Haldia Institute of Technology with a
+          CGPA of 8.93.
+        </p>
+      </div>
+
+      <!-- Quick Information -->
+      <div class="rounded-2xl border border-gray-200 bg-gray-50 p-6 shadow-sm dark:border-gray-700 dark:bg-gray-900">
+
+        <h3 class="mb-5 text-xl font-bold text-gray-900 dark:text-white">
+          Quick Information
+        </h3>
+
+        <div class="space-y-4 text-sm">
+
+          <div>
+            <p class="text-gray-500 dark:text-gray-400">Name</p>
+            <p class="font-semibold text-gray-900 dark:text-white">Arup Bera</p>
+          </div>
+
+          <div>
+            <p class="text-gray-500 dark:text-gray-400">Designation</p>
+            <p class="font-semibold text-gray-900 dark:text-white">Software Developer</p>
+          </div>
+
+          <div>
+            <p class="text-gray-500 dark:text-gray-400">Location</p>
+            <p class="font-semibold text-gray-900 dark:text-white">Haldia, India</p>
+          </div>
+
+          <div>
+            <p class="text-gray-500 dark:text-gray-400">Education</p>
+            <p class="font-semibold text-gray-900 dark:text-white">B.Tech - CSE</p>
+          </div>
+
+          <div>
+            <p class="text-gray-500 dark:text-gray-400">Experience</p>
+            <p class="font-semibold text-gray-900 dark:text-white">July 2024 - Present</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Professional Highlights -->
+    <div>
+      <h2 class="mb-8 text-center text-2xl font-bold text-gray-900 dark:text-white">
+        What I Do
+      </h2>
+
+      <div class="grid gap-6 sm:grid-cols-2">
+
+        @for (item of highlights; track item.title) {
+          <div class="rounded-xl border border-gray-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-900">
+
+            <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-blue-100 text-xl text-blue-600 dark:bg-blue-900/40 dark:text-blue-400">
+              ✓
+            </div>
+
+            <h3 class="mb-3 text-lg font-bold text-gray-900 dark:text-white">
+              {{ item.title }}
+            </h3>
+
+            <p class="leading-7 text-gray-600 dark:text-gray-400">
+              {{ item.description }}
+            </p>
+
+          </div>
+        }
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
