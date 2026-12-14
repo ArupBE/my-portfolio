@@ -22,7 +22,7 @@ certificates = [
   title: 'Industrial Training Program',
   provider: 'MyWBUT',
   icon: '💻',
-  link: '/assets/certificates/mywbut-certificate.pdf'
+  link: 'assets/certificates/mywbut-certificate.pdf'
   },
   {
     title: 'The Web Developer Bootcamp 2023',
